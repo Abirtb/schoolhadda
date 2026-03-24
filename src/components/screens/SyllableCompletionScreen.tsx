@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { SyllableCompletionScreen as SyllableCompletionScreenType } from '@/types/lesson';
 import { ScreenContainer } from '../ScreenContainer';
 import { Feedback } from '../Feedback';
-import { AudioButton } from '../AudioButton';
 
 interface Props {
   screen: SyllableCompletionScreenType;

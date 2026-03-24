@@ -1,5 +1,5 @@
 import React from 'react';
-import { Lesson, Stage } from '@/types/lesson';
+import { Lesson } from '@/types/lesson';
 
 interface ProgressIndicatorProps {
   lesson: Lesson;

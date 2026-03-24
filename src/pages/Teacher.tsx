@@ -47,15 +47,14 @@ export const Teacher: React.FC = () => {
     };
   }, [useBackend, allStudents]);
 
-  const [schoolFilter, setSchoolFilter] = useState<string>(() => teacherSchool || '');
+  const [schoolFilter] = useState<string>(() => teacherSchool || '');
   const [selectedStudent, setSelectedStudent] = useState<Student | null>(null);
   const allLessons = useMemo(() => getAllLessons(), []);
 
-  const [schoolsList, setSchoolsList] = useState<string[]>(() => getSchools());
+  const [, setSchoolsList] = useState<string[]>(() => getSchools());
   useEffect(() => {
     getSchoolsFromApi().then(setSchoolsList);
   }, [refreshKey]);
-  const schools = schoolsList;
   const students = useMemo(() => {
     if (!schoolFilter.trim()) return allStudents;
     return allStudents.filter((s) => (s.school || '').trim() === schoolFilter.trim());

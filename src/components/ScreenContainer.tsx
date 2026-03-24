@@ -27,6 +27,7 @@ interface ScreenContainerProps {
   video?: string;
   children: React.ReactNode;
   onNext?: () => void;
+  onPrevious?: () => void;
   showNext?: boolean;
   nextLabel?: string;
   /** When false, hide the instruction bar (text + audio). */

@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 
 /** Kawaii star: simple 4-point rounded star. */

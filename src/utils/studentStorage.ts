@@ -1,4 +1,4 @@
-import { Student, StudentAnalytics, LessonProgress, ScreenAttempt, PerformanceMetric } from '@/types/student';
+import { Student, StudentAnalytics, PerformanceMetric } from '@/types/student';
 import { useDb, api } from './api';
 
 const STUDENT_KEY = 'noor_student';
@@ -90,7 +90,7 @@ export async function getAnalyticsFromApi(studentId: string): Promise<StudentAna
   if (!useDb()) return getAnalytics(studentId);
   try {
     const data = await api.getAnalytics(studentId);
-    if (data && typeof data === 'object' && (data as StudentAnalytics).studentId) return data as StudentAnalytics;
+    if (data && typeof data === 'object' && 'studentId' in data) return data as unknown as StudentAnalytics;
     return null;
   } catch {
     return null;

@@ -18,7 +18,6 @@ export const NumberDiscoveryScreen: React.FC<Props> = ({ screen, onComplete, onP
   const [completed, setCompleted] = useState(false);
 
   const currentExercise = screen.exercises[currentIndex];
-  const totalCount = currentExercise.items.reduce((sum, item) => sum + item.count, 0);
   const possibleNumbers = [
     currentExercise.targetNumber,
     currentExercise.targetNumber + 1,

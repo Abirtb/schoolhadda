@@ -130,7 +130,7 @@ export const PositionSortingScreen: React.FC<Props> = ({ screen, onComplete, onP
               key={word.text}
               draggable
               onDragStart={(e) => {
-                e.dataTransfer.setData('text/plain', word.text);
+                (e as unknown as React.DragEvent).dataTransfer.setData('text/plain', word.text);
               }}
               className="card-lesson cursor-move hover:scale-105 transform transition-all py-2 px-3 border-2 border-purple-200/50"
             >

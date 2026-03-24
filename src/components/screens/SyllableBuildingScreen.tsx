@@ -2,7 +2,6 @@ import React, { useState, useRef, useEffect } from 'react';
 import { SyllableBuildingScreen as SyllableBuildingScreenType } from '@/types/lesson';
 import { ScreenContainer } from '../ScreenContainer';
 import { Feedback } from '../Feedback';
-import { AudioButton } from '../AudioButton';
 import { ttsPlaceholder } from '@/utils/audio';
 import { motion } from 'framer-motion';
 
@@ -183,7 +182,7 @@ export const SyllableBuildingScreen: React.FC<Props> = ({ screen, onComplete, on
                 key={`${syllable}-${index}`}
                 draggable
                 onDragStart={(e) => {
-                  e.dataTransfer.setData('text/plain', syllable);
+                  (e as unknown as React.DragEvent).dataTransfer.setData('text/plain', syllable);
                 }}
                 className="rounded-2xl cursor-move hover:scale-105 transform transition-all py-3 px-5 border-2 border-purple-200 bg-gradient-to-br from-purple-50 to-white shadow-soft"
               >

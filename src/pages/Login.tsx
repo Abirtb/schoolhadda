@@ -39,8 +39,8 @@ export const Login: React.FC = () => {
         });
         try {
           const data = await api.getAnalytics(student.id);
-          if (data && typeof data === 'object' && (data as StudentAnalytics).studentId) {
-            hydrateAnalytics(student.id, data as StudentAnalytics);
+          if (data && typeof data === 'object' && 'studentId' in data) {
+            hydrateAnalytics(student.id, data as unknown as StudentAnalytics);
           } else {
             saveAnalytics(initializeAnalytics(student.id));
           }

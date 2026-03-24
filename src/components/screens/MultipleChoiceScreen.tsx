@@ -115,7 +115,7 @@ export const MultipleChoiceScreen: React.FC<Props> = ({ screen, onComplete, onPr
           )}
           {screen.image2 && (
             <>
-              {screen.image && <span className="text-2xl font-bold text-gray-400" aria-hidden="">—</span>}
+              {screen.image && <span className="text-2xl font-bold text-gray-400" aria-hidden>—</span>}
               <img
                 src={`/images/${screen.image2}`}
                 alt=""

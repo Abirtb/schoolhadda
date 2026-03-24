@@ -29,7 +29,7 @@ export async function speakTTS(
   stopAudio();
 
   const url = getTtsUrl(t, lang);
-  let resp: Response;
+  let resp: Response | undefined;
 
   if ('caches' in window) {
     const cache = await caches.open(CACHE_NAME);
@@ -44,6 +44,7 @@ export async function speakTTS(
     if (!resp.ok) throw new Error('TTS failed');
   }
 
+  if (!resp) throw new Error('TTS failed');
   const blob = await resp.blob();
   const audioUrl = URL.createObjectURL(blob);
   const audio = new Audio(audioUrl);

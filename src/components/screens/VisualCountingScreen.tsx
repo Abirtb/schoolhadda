@@ -18,7 +18,6 @@ export const VisualCountingScreen: React.FC<Props> = ({ screen, onComplete, onPr
   const [completed, setCompleted] = useState(false);
 
   const currentExercise = screen.exercises[currentIndex];
-  const totalCount = currentExercise.items.reduce((sum, item) => sum + item.count, 0);
   const possibleAnswers = [
     currentExercise.correctAnswer,
     currentExercise.correctAnswer + 1,

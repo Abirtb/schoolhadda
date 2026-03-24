@@ -27,7 +27,6 @@ export const YoutubeVideosScreen: React.FC<Props> = ({ screen, onComplete, onPre
   const video = videos[currentIndex];
   const isLast = currentIndex === videos.length - 1;
   const canGoNext = true;
-  const showFinishNext = isLast;
   const nextLabel = isLast ? 'التالي' : 'الفيديو التالي';
 
   const handleNext = () => {

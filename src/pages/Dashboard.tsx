@@ -11,7 +11,7 @@ export const Dashboard: React.FC = () => {
   const navigate = useNavigate();
   const [student, setStudent] = useState<Student | null>(null);
   const [analytics, setAnalytics] = useState<StudentAnalytics | null>(null);
-  const [metrics, setMetrics] = useState<PerformanceMetric[]>([]);
+  const [, setMetrics] = useState<PerformanceMetric[]>([]);
   const arabicLessons = getLessonsBySection(SECTION_ARABIC);
   const scienceLessons = getLessonsBySection(SECTION_SCIENCE);
 
@@ -42,7 +42,6 @@ export const Dashboard: React.FC = () => {
   const totalScreens = allLessonsForProgress.reduce((sum, l) => sum + l.stages.reduce((s, st) => s + st.screens.length, 0), 0);
   const progressPercent = totalScreens > 0 ? (completedScreens / totalScreens) * 100 : 0;
   const averageScore = analytics?.averageScore || 0;
-  const totalTime = Math.floor((analytics?.totalTimeSpent || 0) / 60);
 
   return (
     <div className="min-h-screen flex flex-col relative overflow-hidden bg-gradient-to-b from-indigo-900 via-purple-900 to-indigo-900">
