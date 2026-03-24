@@ -1,0 +1,5 @@
+# Public folder for static assets
+
+Place your assets here:
+- images/ - for lesson images
+- audio/ - for audio files (when replacing TTS)

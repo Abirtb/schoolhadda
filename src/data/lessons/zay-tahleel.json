@@ -1,0 +1,100 @@
+{
+  "id": "zay-tahleel",
+  "title": "حرف الزاي تحليل",
+  "description": "مَرْحَلَةُ التَّحْلِيلِ: التَّعَرُّفُ عَلَى الحَرْفِ وَأَلْعَابُ التَّحْلِيلِ",
+  "stages": [
+    {
+      "id": "letter-recognition",
+      "title": "مَرْحَلَةُ التَّحْلِيلِ",
+      "screens": [
+        {
+          "id": "letter-visual-audio",
+          "type": "letter-recognition",
+          "title": "التَّعَرُّفُ عَلَى الحَرْفِ بَصْرِيًّا وَسَمْعِيًّا",
+          "instruction": "عِنْدَ النَّقْرِ عَلَى الكَلِمَةِ تُقْرَأُ ثُمَّ يَتَغَيَّرُ لَوْنُ حَرْفِ الزَّايِ وَيَظْهَرُ كَبِيرًا عَلَى الشَّاشَةِ وَيُقْرَأُ مُنْفَصِلًا (مَثَلاً زَ)",
+          "words": [
+            { "text": "زيتٌ", "syllable": "زَ", "audio": "zayt", "image": "zayt.png" },
+            { "text": "منزلٌ", "syllable": "زِ", "audio": "manzil", "image": "manzil.png" },
+            { "text": "الخبزُ", "syllable": "زُ", "audio": "khubz", "image": "khubz.png" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "أَلْعَابٌ",
+      "screens": [
+        {
+          "id": "game-1",
+          "type": "listen-and-color",
+          "title": "اللعبة (1): اِسْمَعْ وَلَوِّن",
+          "instruction": "أَسْمَعُ جَيِّدًا، وَإِذَا سَمِعْتَ حَرْفَ (ز) أُلَوِّنُ الصُّورَةَ.",
+          "items": [
+            { "id": "qird", "word": "قِرْدٌ", "hasZay": false, "image": "monkey.png", "audio": "qird" },
+            { "id": "zahra", "word": "زَهْرَةٌ", "hasZay": true, "image": "flower.png", "imageColored": "flower-colored.png", "audio": "zahra" },
+            { "id": "ghazala", "word": "غَزَالَةٌ", "hasZay": true, "image": "gazelle-colored.png", "imageColored": "gazelle-colored.png", "audio": "ghazala" },
+            { "id": "arnab", "word": "أَرْنَبٌ", "hasZay": false, "image": "rabbit.png", "audio": "arnab" },
+            { "id": "tilfaz", "word": "تِلْفَازٌ", "hasZay": true, "image": "tv.png", "imageColored": "tv-colored.png", "audio": "tilfaz" }
+          ]
+        },
+        {
+          "id": "game-2",
+          "type": "word-selection",
+          "title": "اللعبة (2) أختار الكلمات",
+          "instruction": "التَّعْلِيمَةُ: أَضْغَطُ عَلَى الْكَلِمَاتِ الَّتِي أَرَى فِيهَا حَرْفَ الزَّايِ.\n(فِي كُلِّ مَرَّةٍ عِنْدَ الضَّغْطِ يَتَلَوَّنُ حَرْفُ الزَّايِ وَيُقْرَأُ مُنْفَصِلًا)",
+          "sentence": "زَارَ زِيَادٌ مَنْزِلَ صَدِيقِهِ زَكَرِيَّا.",
+          "words": [
+            { "text": "زار", "textVocalized": "زَارَ", "hasZay": true, "position": 0 },
+            { "text": "زياد", "textVocalized": "زِيَادٌ", "hasZay": true, "position": 1 },
+            { "text": "منزل", "textVocalized": "مَنْزِلَ", "hasZay": true, "position": 2 },
+            { "text": "صديقه", "textVocalized": "صَدِيقِهِ", "hasZay": false, "position": 3 },
+            { "text": "زكريا", "textVocalized": "زَكَرِيَّا", "hasZay": true, "position": 4 }
+          ]
+        },
+        {
+          "id": "game-3",
+          "type": "matching",
+          "title": "اللُّعْبَةُ (4) ارْبُطْ",
+          "instruction": "أَرْبُطُ كُلَّ كَلْمَةٍ بِصُورَتِهَا الْمُنَاسِبَةِ.",
+          "pairs": [
+            { "word": "مِيزَانٌ", "image": "scale.png", "audio": "mizan" },
+            { "word": "حَلَزُونٌ", "image": "snail.png", "audio": "halzoon" },
+            { "word": "مَوْزٌ", "image": "banana.png", "audio": "mawz" },
+            { "word": "زَرَافَةٌ", "image": "giraffe.png", "audio": "zarafa" },
+            { "word": "مِزْمَارٌ", "image": "flute.png", "audio": "mizmar" }
+          ]
+        },
+        {
+          "id": "game-4",
+          "type": "position-sorting",
+          "title": "اللُّعْبَةُ (5) أَضَعُ الكَلِمَاتِ فِي الجَدْوَلِ",
+          "instruction": "أَضَعُ كُلَّ كَلِمَةٍ فِي مَكَانِهَا المُنَاسِبِ فِي الجَدْوَلِ.",
+          "words": [
+            { "text": "زِينَةٌ", "position": "start", "audio": "zayna" },
+            { "text": "خُبْزٌ", "position": "end", "audio": "khubz" },
+            { "text": "زَهْرَةٌ", "position": "start", "audio": "zahra" },
+            { "text": "خِزَانَةٌ", "position": "middle", "audio": "khizana" },
+            { "text": "كَنْزٌ", "position": "end", "audio": "kanz" },
+            { "text": "جَزَرٌ", "position": "middle", "audio": "jazar" }
+          ],
+          "columns": [
+            { "id": "start", "label": "ز فِي البِدَايَةِ", "image": "zay-placement-ref.png" },
+            { "id": "middle", "label": "ز فِي الوَسَطِ", "image": "zay-placement-ref.png" },
+            { "id": "end", "label": "ز فِي النِّهَايَةِ", "image": "zay-placement-ref.png" }
+          ]
+        },
+        {
+          "id": "game-5",
+          "type": "pronunciation",
+          "title": "اللعبة (6): اِنْطِقْ وَاسْمَع",
+          "instruction": "التَّعْلِيمَةُ: اِسْمَعْ ثُمَّ رَدِّدْ مَعِي:\nزَ – زُ – زِ\nزَا – زُو – زِي\nزًا – زٌ – زٍ",
+          "syllables": [
+            { "text": "زَ – زُ – زِ", "audio": "زَ زُ زِ" },
+            { "text": "زَا – زُو – زِي", "audio": "زَا زُو زِي" },
+            { "text": "زًا – زٌ – زٍ", "audio": "زًا زٌ زٍ" }
+          ]
+        }
+      ]
+    }
+  ]
+}

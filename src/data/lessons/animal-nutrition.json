@@ -1,0 +1,182 @@
+{
+  "id": "animal-nutrition",
+  "title": "التَّغْذِيَةُ عِنْدَ الحَيَوَانِ",
+  "description": "تَعَلَّمْ عَنْ أَنْوَاعِ الطَّعَامِ الَّتِي تَأْكُلُهَا الحَيَوَانَاتُ المُخْتَلِفَةُ",
+  "stages": [
+    {
+      "id": "introduction",
+      "title": "مقدمة",
+      "screens": [
+        {
+          "id": "nutrition-intro",
+          "type": "reading",
+          "title": "التغذية عند الحيوان",
+          "instruction": "اسْتَمِعْ إِلَى النَّصِّ عَنْ تَغْذِيَةِ الحَيَوَانَاتِ",
+          "text": "الحَيَوَانَاتُ تَأْكُلُ أَنْوَاعًا مُخْتَلِفَةً مِنَ الطَّعَامِ.\nالأَسَدُ يَأْكُلُ اللَّحْمَ.\nالأَرْنَبُ يَأْكُلُ الجَزَرَ وَالخُضَرَ.\nالبَقَرَةُ تَأْكُلُ العُشْبَ.\nالطَّائِرُ يَأْكُلُ الحُبُوبَ.",
+          "audio": "nutrition-intro"
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "أنشطة تفاعلية",
+      "screens": [
+        {
+          "id": "complete-sentence-nutrition",
+          "type": "multiple-select",
+          "title": "أَكْمِلْ الجُمْلَةَ بِمَا يُنَاسِبُ",
+          "instruction": "تَحْتَاجُ الحَيَوَانَاتُ إِلَى الغِذَاءِ لِكَي ……………… وَ ………………",
+          "choices": [
+            { "id": "live", "text": "تَعِيشُ", "correct": true },
+            { "id": "grow", "text": "تَنْمُو", "correct": true },
+            { "id": "fly", "text": "تَطِيرُ", "correct": false },
+            { "id": "speak", "text": "تَتَكَلَّمُ", "correct": false }
+          ]
+        },
+        {
+          "id": "classify-animals-by-diet",
+          "type": "position-sorting",
+          "title": "أُلَاحِظُ الحَيَوَانَاتِ ثُمَّ أُصَنِّفُهَا حَسَبَ نَوْعِ الغِذَاءِ",
+          "instruction": "🟢 عَاشِبَةٌ (نَبَاتَاتٌ) 🔴 لَاحِمَةٌ (لَحْمٌ) 🔵 كَالْشَةٌ (نَبَاتٌ وَلَحْمٌ). ضَعْ كُلَّ حَيَوَانٍ فِي الخَانَةِ المُنَاسِبَةِ:",
+          "words": [
+            { "text": "🐎 حصان", "position": "start", "audio": "حصان" },
+            { "text": "🦊 ثعلب", "position": "middle", "audio": "ثعلب" },
+            { "text": "🐔 دجاجة", "position": "end", "audio": "دجاجة" },
+            { "text": "🐘 فيل", "position": "start", "audio": "فيل" },
+            { "text": "🐱 قط", "position": "middle", "audio": "قط" },
+            { "text": "🐦 عصفور", "position": "end", "audio": "عصفور" },
+            { "text": "🐐 ماعز", "position": "start", "audio": "ماعز" },
+            { "text": "🐊 تمساح", "position": "middle", "audio": "تمساح" }
+          ],
+          "columns": [
+            { "id": "start", "label": "عاشبة" },
+            { "id": "middle", "label": "لاحمة" },
+            { "id": "end", "label": "كالشة" }
+          ]
+        },
+        {
+          "id": "animal-food-matching",
+          "type": "matching",
+          "title": "ارْبُطْ الحَيَوَانَ بِغِذَائِهِ المُنَاسِبِ",
+          "instruction": "ارْبُطْ كُلَّ حَيَوَانٍ بِالغِذَاءِ المُنَاسِبِ لَهُ",
+          "pairs": [
+            { "word": "🐄 بقرة", "image": "", "imageEmoji": "🌿", "audio": "بقرة" },
+            { "word": "🦁 أسد", "image": "", "imageEmoji": "🍖", "audio": "أسد" },
+            { "word": "🐔 دجاجة", "image": "", "imageEmoji": "🌽", "audio": "دجاجة" },
+            { "word": "🐦 عصفور", "image": "", "imageEmoji": "🪱", "audio": "عصفور" },
+            { "word": "🐻 دب", "image": "", "imageEmoji": "🍯", "audio": "دب" },
+            { "word": "🐢 سلحفاة", "image": "", "imageEmoji": "🥬", "audio": "سلحفاة" }
+          ]
+        },
+        {
+          "id": "observe-elephant-question",
+          "type": "multiple-choice",
+          "title": "ألاحظ الصورة ثم أجيب",
+          "instruction": "🐘 🌿 ماذا يأكل الفيل؟",
+          "choices": [
+            { "id": "meat", "text": "اللحم", "correct": false },
+            { "id": "plants", "text": "النباتات", "correct": true }
+          ]
+        },
+        {
+          "id": "tf-rabbit",
+          "type": "multiple-choice",
+          "title": "أضع علامة صحيح أو خطأ",
+          "instruction": "🐰 يأكل الجزر",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "tf-tiger",
+          "type": "multiple-choice",
+          "title": "أضع علامة صحيح أو خطأ",
+          "instruction": "🐅 يأكل العشب",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": false },
+            { "id": "false", "text": "خطأ", "correct": true }
+          ]
+        },
+        {
+          "id": "tf-bird",
+          "type": "multiple-choice",
+          "title": "أضع علامة صحيح أو خطأ",
+          "instruction": "🐦 يأكل الحبوب",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "tf-wolf",
+          "type": "multiple-choice",
+          "title": "أضع علامة صحيح أو خطأ",
+          "instruction": "🐺 يأكل اللحم",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "tf-turtle",
+          "type": "multiple-choice",
+          "title": "أضع علامة صحيح أو خطأ",
+          "instruction": "🐢 تأكل النباتات",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "color-food-cat",
+          "type": "multiple-choice",
+          "title": "لوّن الغذاء المناسب لكل حيوان",
+          "instruction": "🐱 → اختر الغذاء المناسب:",
+          "choices": [
+            { "id": "meat", "text": "🍖", "correct": true },
+            { "id": "corn", "text": "🌽", "correct": false },
+            { "id": "carrot", "text": "🥕", "correct": false }
+          ]
+        },
+        {
+          "id": "color-food-horse",
+          "type": "multiple-choice",
+          "title": "لوّن الغذاء المناسب لكل حيوان",
+          "instruction": "🐎 → اختر الغذاء المناسب:",
+          "choices": [
+            { "id": "grass", "text": "🌿", "correct": true },
+            { "id": "meat", "text": "🍖", "correct": false }
+          ]
+        },
+        {
+          "id": "color-food-bear",
+          "type": "multiple-choice",
+          "title": "لوّن الغذاء المناسب لكل حيوان",
+          "instruction": "🐻 → اختر الغذاء المناسب:",
+          "choices": [
+            { "id": "honey", "text": "🍯", "correct": true },
+            { "id": "meat", "text": "🥩", "correct": false },
+            { "id": "grass", "text": "🌿", "correct": false }
+          ]
+        },
+        {
+          "id": "complete-animal-type",
+          "type": "fill-in-choice",
+          "title": "أكمل بما يناسب",
+          "instruction": "عاشب – لاحم – كالش",
+          "choices": [
+            { "id": "herbivore", "text": "عاشب" },
+            { "id": "carnivore", "text": "لاحم" },
+            { "id": "omnivore", "text": "كالش" }
+          ],
+          "questions": [
+            { "id": "a", "text": "الأسد حيوان ……………", "correctChoiceId": "carnivore" },
+            { "id": "b", "text": "البقرة حيوان ……………", "correctChoiceId": "herbivore" },
+            { "id": "c", "text": "الدجاجة حيوان ……………", "correctChoiceId": "omnivore" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "number-discovery",
+  "title": "جَمْعُ الأَعْدَادِ الأَقَلِّ مِنْ عَشَرَة واكْتِشَافُ العَدَدِ 10",
+  "description": "تعلم جمع الأعداد واكتشاف العدد 10",
+  "stages": [
+    {
+      "id": "intro",
+      "title": "مقدمة",
+      "screens": [
+        {
+          "id": "discovery-intro",
+          "type": "reading",
+          "title": "اكتشاف العدد",
+          "instruction": "استمع إلى شرح اكتشاف الأعداد",
+          "text": "يمكننا اكتشاف العدد من خلال العد والجمع.\nعندما نجمع الأعداد الأقل من عشرة، نكتشف العدد الكلي.\nعد معي: 1، 2، 3، 4، 5، 6، 7، 8، 9، 10!",
+          "audio": "discovery-intro"
+        }
+      ]
+    },
+    {
+      "id": "exercises",
+      "title": "تمارين الجمع واكتشاف العدد 10",
+      "screens": [
+        {
+          "id": "ex1",
+          "type": "multiple-choice",
+          "title": "التمرين 1: اختر الإجابة الصحيحة",
+          "instruction": "❓ 2 + 3 = ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "أَرْبَعَة", "correct": false },
+            { "id": "c2", "text": "خَمْسَة", "correct": true },
+            { "id": "c3", "text": "سِتَّة", "correct": false }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "multiple-choice",
+          "title": "التمرين 2: اختر الإجابة الصحيحة",
+          "instruction": "❓ 1 + 6 = ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "سَبْعَة", "correct": true },
+            { "id": "c2", "text": "سِتَّة", "correct": false },
+            { "id": "c3", "text": "ثَمَانِيَة", "correct": false }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "multiple-choice",
+          "title": "التمرين 3: اضغط على الصورة المناسبة",
+          "instruction": "🖼️ في السَّلَّةِ 2 + 4 تَفَّاحَات ❓ كَمْ تَفَّاحَةً فِي المَجْمُوعِ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "سِتَّة", "correct": true },
+            { "id": "c2", "text": "سَبْعَة", "correct": false },
+            { "id": "c3", "text": "ثَمَانِيَة", "correct": false }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "multiple-choice",
+          "title": "التمرين 4: صح أم خطأ",
+          "instruction": "❓ 3 + 5 = 8",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "✔ صحيح", "correct": true },
+            { "id": "c2", "text": "✘ خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "multiple-choice",
+          "title": "التمرين 5: اكمل العدد حتى 10",
+          "instruction": "❓ لَدَي 7 تَفَّاحَات. كَمْ تَفَّاحَةً أَحْتَاجُ لِأَصِلَ إِلَى 10؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "ثَلَاثَة", "correct": true },
+            { "id": "c2", "text": "اثْنَان", "correct": false },
+            { "id": "c3", "text": "أَرْبَعَة", "correct": false }
+          ]
+        },
+        {
+          "id": "ex6",
+          "type": "ordering",
+          "title": "التمرين 6: ترتيب الأعداد",
+          "instruction": "رَتِّبِ الأَعْدَادَ مِنَ الأَصْغَرِ إِلَى الأَكْبَرِ: 2، 5، 3، 4",
+          "sentences": [
+            { "id": "n2", "text": "2", "order": 0 },
+            { "id": "n5", "text": "5", "order": 3 },
+            { "id": "n3", "text": "3", "order": 1 },
+            { "id": "n4", "text": "4", "order": 2 }
+          ]
+        },
+        {
+          "id": "ex7",
+          "type": "multiple-choice",
+          "title": "التمرين 7: جمع الصور المتعددة",
+          "instruction": "🖼️ 3 قِطَط 🐱 + 2 فَأْر 🐭 + 5 أَرْنَب 🐰 ❓ كَمْ عَدَدَ الْحَيَوَانَاتِ الكُلِّي؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "9", "correct": false },
+            { "id": "c2", "text": "10", "correct": true },
+            { "id": "c3", "text": "11", "correct": false }
+          ]
+        },
+        {
+          "id": "ex8",
+          "type": "multiple-choice",
+          "title": "التمرين 8: اكتشف العدد 10",
+          "instruction": "❓ لَدَيْكَ 3 + 4 تَفَّاحَات. كَمْ تَفَّاحَةً تَحْتَاجُ لِتَكْمِلَ 10؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "ثَلَاثَة", "correct": true },
+            { "id": "c2", "text": "اثْنَان", "correct": false },
+            { "id": "c3", "text": "أَرْبَعَة", "correct": false }
+          ]
+        },
+        {
+          "id": "ex9",
+          "type": "multiple-choice",
+          "title": "التمرين 9: سباق الجمع",
+          "instruction": "❓ 2 + 7 = ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "9", "correct": true },
+            { "id": "c2", "text": "10", "correct": false },
+            { "id": "c3", "text": "11", "correct": false }
+          ]
+        },
+        {
+          "id": "ex10",
+          "type": "multiple-choice",
+          "title": "التمرين 10: اربط الصورة بالعدد الصحيح",
+          "instruction": "كَمْ تَفَّاحَةً تَرَى؟ اضغط على العدد الصَّحِيح:",
+          "image": "apple.png",
+          "imageCount": 6,
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "5", "correct": false },
+            { "id": "c2", "text": "6", "correct": true },
+            { "id": "c3", "text": "7", "correct": false }
+          ]
+        },
+        {
+          "id": "ex12",
+          "type": "multiple-choice",
+          "title": "التمرين 12: صواب أو خطأ",
+          "instruction": "❓ 4 + 6 = 10",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "✔ صحيح", "correct": true },
+            { "id": "c2", "text": "✘ خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "ex13",
+          "type": "multiple-choice",
+          "title": "التمرين 13: جمع بدون صور – اختيار متعدد",
+          "instruction": "2+5=؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "6", "correct": false },
+            { "id": "c2", "text": "7", "correct": true },
+            { "id": "c3", "text": "8", "correct": false }
+          ]
+        },
+        {
+          "id": "ex14",
+          "type": "multiple-choice",
+          "title": "التمرين 14: اكمل العدد حتى 10",
+          "instruction": "❓ 8 + ___ = 10",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "1", "correct": false },
+            { "id": "c2", "text": "2", "correct": true },
+            { "id": "c3", "text": "3", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

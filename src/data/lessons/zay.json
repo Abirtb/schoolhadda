@@ -1,0 +1,270 @@
+{
+  "id": "zay",
+  "title": "حَرْفُ الزَّايِ (ز)",
+  "description": "تَعَلَّمُ حَرْفَ الزَّايِ مِنْ خِلَالِ القِصَصِ وَالأَلْعَابِ التِّفَاعُلِيَّةِ",
+  "stages": [
+    {
+      "id": "reading",
+      "title": "مَرْحَلَةُ الشُّمُولِ",
+      "screens": [
+        {
+          "id": "reading-text",
+          "type": "reading",
+          "title": "قِرَاءَةٌ",
+          "instruction": "زِرَ استَمِعْ لِلنَّصِّ (صَوْتٌ بَطِيءٌ + وَاضِحٌ)",
+          "text": "فِي العُطْلَةِ، زَارَ رَمْزِي وَزَيْنَبُ ضَيْعَةَ العَمِّ حَمْزَةَ.\nلَقَدْ حَلَّ مَوْسِمُ جَنِي الزَّيْتُونِ.\nسَلَّتْ رَمْزِي وَزَيْنَبُ حَبَّاتِ الزَّيْتُونِ.\nحَانَ وَقْتُ الغَدَاءِ، أَخْرَجَ العَمُّ حَمْزَةُ قَارُورَةَ زَيْتٍ وَخُبْزًا مِنْ قُفَّتِهِ.",
+          "audio": "reading-text-full",
+          "video": "/videos/zay/stage1-reading-intro.mp4",
+          "image": "olive-harvest.png"
+        },
+        {
+          "id": "question-1",
+          "type": "character-selection",
+          "title": "سُؤَالٌ (1) شَخْصِيَّاتُ النَّصِّ",
+          "instruction": "ارْبُطْ كُلَّ صُورَةٍ بِالاسْمِ الصَّحِيحِ (اضْغَطْ عَلَى الاسْمِ ثُمَّ عَلَى الصُّورَةِ):",
+          "characters": [
+            { "id": "ramzi", "name": "رَمْزِي", "image": "ramzi.png" },
+            { "id": "zaynab", "name": "زَيْنَبُ", "image": "zaynab.png" },
+            { "id": "uncle-hamza", "name": "العَمُّ حَمْزَةُ", "image": "uncle-hamza.png" }
+          ],
+          "correctAnswer": ["ramzi", "zaynab", "uncle-hamza"]
+        },
+        {
+          "id": "question-2",
+          "type": "multiple-choice",
+          "title": "سُؤَالٌ (2) مَتَى دَارَتْ أَحْدَاثُ النَّصِّ؟",
+          "instruction": "فَكِّرْ قَلِيلاً، أَنْتَ قَادِرٌ",
+          "choices": [
+            { "id": "a", "text": "فِي العُطْلَةِ", "correct": true },
+            { "id": "b", "text": "فِي الصَّبَاحِ", "correct": false }
+          ]
+        },
+        {
+          "id": "question-3",
+          "type": "multiple-choice",
+          "title": "سُؤَالٌ (3) أَيْنَ ذَهَبَ رَمْزِي وَزَيْنَبُ؟",
+          "instruction": "اخْتَرِ الإجَابَةَ الصَّحِيحَةَ",
+          "choices": [
+            { "id": "a", "text": "إِلَى ضَيْعَةِ العَمِّ حَمْزَةَ", "correct": true },
+            { "id": "b", "text": "إِلَى السُّوقِ", "correct": false }
+          ]
+        },
+        {
+          "id": "question-4",
+          "type": "multiple-choice",
+          "title": "سُؤَالٌ (4) مَاذَا أَخْرَجَ العَمُّ حَمْزَةُ مِنْ قُفَّتِهِ؟",
+          "instruction": "انْظُرْ جَيِّدًا ثُمَّ أَجِبْ",
+          "choices": [
+            { "id": "a", "text": "قَارُورَةُ زَيْتٍ وَخُبْزًا", "correct": true },
+            { "id": "b", "text": "مَاءٌ وَفَوَاكِهُ", "correct": false }
+          ]
+        },
+        {
+          "id": "question-5",
+          "type": "ordering",
+          "title": "سُؤَالٌ (5) أُرَتِّبُ أَحْدَاثَ النَّصِّ",
+          "instruction": "أُرَتِّبُ الجُمَلَ حَسَبَ مَا وَرَدَ فِي النَّصِّ",
+          "sentences": [
+            { "id": "1", "text": "سَلَّتْ رَمْزِي وَزَيْنَبُ حَبَّاتِ الزَّيْتُونِ.", "order": 2 },
+            { "id": "2", "text": "زَارَ رَمْزِي وَزَيْنَبُ ضَيْعَةَ العَمِّ حَمْزَةَ.", "order": 0 },
+            { "id": "3", "text": "أَخْرَجَ العَمُّ حَمْزَةُ قَارُورَةَ زَيْتٍ وَخُبْزًا.", "order": 3 },
+            { "id": "4", "text": "حَلَّ مَوْسِمُ جَنِي الزَّيْتُونِ.", "order": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "letter-recognition",
+      "title": "مَرْحَلَةُ التَّحْلِيلِ",
+      "screens": [
+        {
+          "id": "letter-visual-audio",
+          "type": "letter-recognition",
+          "title": "التَّعَرُّفُ عَلَى الحَرْفِ بَصْرِيًّا وَسَمْعِيًّا",
+          "instruction": "عِنْدَ النَّقْرِ عَلَى الكَلِمَةِ تُقْرَأُ ثُمَّ يَتَغَيَّرُ لَوْنُ حَرْفِ الزَّايِ وَيَظْهَرُ كَبِيرًا عَلَى الشَّاشَةِ وَيُقْرَأُ مُنْفَصِلًا (مَثَلاً زَ)",
+          "words": [
+            { "text": "زيتٌ", "syllable": "زَ", "audio": "zayt", "image": "zayt.png" },
+            { "text": "منزلٌ", "syllable": "زِ", "audio": "manzil", "image": "manzil.png" },
+            { "text": "الخبزُ", "syllable": "زُ", "audio": "khubz", "image": "khubz.png" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "أَلْعَابٌ",
+      "screens": [
+        {
+          "id": "game-1",
+          "type": "listen-and-color",
+          "title": "اللعبة (1): اِسْمَعْ وَلَوِّن",
+          "instruction": "أَسْمَعُ جَيِّدًا، وَإِذَا سَمِعْتَ حَرْفَ (ز) أُلَوِّنُ الصُّورَةَ.",
+          "items": [
+            { "id": "qird", "word": "قِرْدٌ", "hasZay": false, "image": "monkey.png", "audio": "qird" },
+            { "id": "zahra", "word": "زَهْرَةٌ", "hasZay": true, "image": "flower.png", "imageColored": "flower-colored.png", "audio": "zahra" },
+            { "id": "ghazala", "word": "غَزَالَةٌ", "hasZay": true, "image": "gazelle-colored.png", "imageColored": "gazelle-colored.png", "audio": "ghazala" },
+            { "id": "arnab", "word": "أَرْنَبٌ", "hasZay": false, "image": "rabbit.png", "audio": "arnab" },
+            { "id": "tilfaz", "word": "تِلْفَازٌ", "hasZay": true, "image": "tv.png", "imageColored": "tv-colored.png", "audio": "tilfaz" }
+          ]
+        },
+        {
+          "id": "game-2",
+          "type": "word-selection",
+          "title": "اللعبة (2) أختار الكلمات",
+          "instruction": "التَّعْلِيمَةُ: أَضْغَطُ عَلَى الْكَلِمَاتِ الَّتِي أَرَى فِيهَا حَرْفَ الزَّايِ.\n(فِي كُلِّ مَرَّةٍ عِنْدَ الضَّغْطِ يَتَلَوَّنُ حَرْفُ الزَّايِ وَيُقْرَأُ مُنْفَصِلًا)",
+          "sentence": "زَارَ زِيَادٌ مَنْزِلَ صَدِيقِهِ زَكَرِيَّا.",
+          "words": [
+            { "text": "زار", "textVocalized": "زَارَ", "hasZay": true, "position": 0 },
+            { "text": "زياد", "textVocalized": "زِيَادٌ", "hasZay": true, "position": 1 },
+            { "text": "منزل", "textVocalized": "مَنْزِلَ", "hasZay": true, "position": 2 },
+            { "text": "صديقه", "textVocalized": "صَدِيقِهِ", "hasZay": false, "position": 3 },
+            { "text": "زكريا", "textVocalized": "زَكَرِيَّا", "hasZay": true, "position": 4 }
+          ]
+        },
+        {
+          "id": "game-3-sequence",
+          "type": "sentence-sequencing",
+          "title": "اللعبة (3): أُرَتِّبُ الْجُمَلَ",
+          "instruction": "أَنْصِتُ جَيَّدًا وَأُرَتِّبُ الْجُمَلَ بِوَضْعِ الْأَرْقَامِ مِنْ 1 إِلَى 4:",
+          "sentences": [
+            { "id": "s1", "text": "اسْتَيْقَظَ وَلِيدٌ مِنَ النَّوْمِ.", "order": 1, "image": "walid-wake.png" },
+            { "id": "s2", "text": "غَسَلَ أَسْنَانَهُ.", "order": 2, "image": "walid-teeth.png" },
+            { "id": "s3", "text": "تَنَاوَلَ فَطُورَهُ.", "order": 3, "image": "walid-breakfast.png" },
+            { "id": "s4", "text": "ذَهَبَ إِلَى المَدْرَسَةِ.", "order": 4, "image": "walid-school.png" }
+          ]
+        },
+        {
+          "id": "game-3-match-sentences",
+          "type": "listening-matching",
+          "title": "أَضَعُ كُلَّ جُمْلَةٍ أَمَامَ الصُّورَةِ الْمُنَاسِبَةِ",
+          "instruction": "أَضَعُ كُلَّ جُمْلَةٍ أَمَامَ الصُّورَةِ الْمُنَاسِبَةِ لَهَا.",
+          "sentences": [
+            { "id": "w1", "text": "اسْتَيْقَظَ وَلِيدٌ مِنَ النَّوْمِ.", "image": "walid-wake.png", "audio": "اسْتَيْقَظَ وَلِيدٌ مِنَ النَّوْمِ.", "ttsOnly": true },
+            { "id": "w2", "text": "غَسَلَ أَسْنَانَهُ.", "image": "walid-teeth.png", "audio": "غَسَلَ أَسْنَانَهُ.", "ttsOnly": true },
+            { "id": "w3", "text": "تَنَاوَلَ فَطُورَهُ.", "image": "walid-breakfast.png", "audio": "تَنَاوَلَ فَطُورَهُ.", "ttsOnly": true },
+            { "id": "w4", "text": "ذَهَبَ إِلَى المَدْرَسَةِ.", "image": "walid-school.png", "audio": "ذَهَبَ إِلَى المَدْرَسَةِ.", "ttsOnly": true }
+          ]
+        },
+        {
+          "id": "game-3",
+          "type": "matching",
+          "title": "اللُّعْبَةُ (4) ارْبُطْ",
+          "instruction": "أَرْبُطُ كُلَّ كَلْمَةٍ بِصُورَتِهَا الْمُنَاسِبَةِ.",
+          "pairs": [
+            { "word": "مِيزَانٌ", "image": "scale.png", "audio": "mizan" },
+            { "word": "حَلَزُونٌ", "image": "snail.png", "audio": "halzoon" },
+            { "word": "مَوْزٌ", "image": "banana.png", "audio": "mawz" },
+            { "word": "زَرَافَةٌ", "image": "giraffe.png", "audio": "zarafa" },
+            { "word": "مِزْمَارٌ", "image": "flute.png", "audio": "mizmar" }
+          ]
+        },
+        {
+          "id": "game-4",
+          "type": "position-sorting",
+          "title": "اللُّعْبَةُ (5) أَضَعُ الكَلِمَاتِ فِي الجَدْوَلِ",
+          "instruction": "أَضَعُ كُلَّ كَلِمَةٍ فِي مَكَانِهَا المُنَاسِبِ فِي الجَدْوَلِ.",
+          "words": [
+            { "text": "زِينَةٌ", "position": "start", "audio": "zayna" },
+            { "text": "خُبْزٌ", "position": "end", "audio": "khubz" },
+            { "text": "زَهْرَةٌ", "position": "start", "audio": "zahra" },
+            { "text": "خِزَانَةٌ", "position": "middle", "audio": "khizana" },
+            { "text": "كَنْزٌ", "position": "end", "audio": "kanz" },
+            { "text": "جَزَرٌ", "position": "middle", "audio": "jazar" }
+          ],
+          "columns": [
+            { "id": "start", "label": "ز فِي البِدَايَةِ" },
+            { "id": "middle", "label": "ز فِي الوَسَطِ" },
+            { "id": "end", "label": "ز فِي النِّهَايَةِ" }
+          ]
+        },
+        {
+          "id": "game-5",
+          "type": "pronunciation",
+          "title": "اللعبة (6): اِنْطِقْ وَاسْمَع",
+          "instruction": "التَّعْلِيمَةُ: اِسْمَعْ ثُمَّ رَدِّدْ مَعِي:\nزَ – زُ – زِ\nزَا – زُو – زِي\nزًا – زٌ – زٍ",
+          "syllables": [
+            { "text": "زَ – زُ – زِ", "audio": "زَ زُ زِ" },
+            { "text": "زَا – زُو – زِي", "audio": "زَا زُو زِي" },
+            { "text": "زًا – زٌ – زٍ", "audio": "زًا زٌ زٍ" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-construction",
+      "title": "مَرْحَلَةُ التَّرْكِيبِ",
+      "screens": [
+        {
+          "id": "construction-1",
+          "type": "syllable-completion",
+          "title": "اللعبة (1): أَخْتَارُ الْمَقْطَعَ الصَّحِيحَ",
+          "instruction": "المَقَاطِعُ المُعْرَضَةُ: اخْتَرِ المَقْطَعَ الصَّحِيحَ لِتُكْمِلَ الكَلِمَةَ.",
+          "questions": [
+            { "id": "q1", "partial": "........ـتُونٌ", "target": "زَيْتُونٌ", "image": "zaytoon.png", "choices": [{ "text": "زَيْـ", "correct": true }, { "text": "سَيْـ", "correct": false }, { "text": "رَيْـ", "correct": false }] },
+            { "id": "q2", "partial": "......هْرَةٌ", "target": "زَهْرَةٌ", "image": "flower.png", "choices": [{ "text": "زَ", "correct": true }, { "text": "بَـ", "correct": false }, { "text": "كَـ", "correct": false }] },
+            { "id": "q3", "partial": "مَوْ....", "target": "مَوْزٌ", "image": "banana.png", "choices": [{ "text": "زٌ", "correct": true }, { "text": "نٌ", "correct": false }, { "text": "فٌ", "correct": false }] },
+            { "id": "q4", "partial": "خُبْــ.....", "target": "خُبْزٌ", "image": "bread.png", "choices": [{ "text": "ــزٌ", "correct": true }, { "text": "سٌ", "correct": false }, { "text": "لٌ", "correct": false }] },
+            { "id": "q5", "partial": "مَنْــ....لٌ", "target": "مَنْزِلٌ", "image": "house.png", "choices": [{ "text": "ـــمَـ", "correct": false }, { "text": "ـــزِ", "correct": true }, { "text": "بٌ", "correct": false }] },
+            { "id": "q6", "partial": "جَــ....رٌ", "target": "جَزَرٌ", "image": "carrot.png", "choices": [{ "text": "ـــسِـ", "correct": false }, { "text": "ـــفـِ", "correct": false }, { "text": "ــــزِ", "correct": true }] }
+          ]
+        },
+        {
+          "id": "construction-2-khubz",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "khubz", "target": "خُبْزٌ", "image": "bread.jpg", "syllables": ["خُبْـ", "ــزٌ"], "audio": "khubz" }]
+        },
+        {
+          "id": "construction-2-jazar",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "jazar", "target": "جَزَرٌ", "image": "carrot.jpg", "syllables": ["جَـ", "ــزَرٌ"], "audio": "jazar" }]
+        },
+        {
+          "id": "construction-2-manzil",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "manzil", "target": "مَنْزِلٌ", "image": "house.jpg", "syllables": ["مَنْـ", "ــزِ", "لٌ"], "audio": "manzil" }]
+        },
+        {
+          "id": "construction-2-zarafa",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "zarafa", "target": "زَرَافَةٌ", "image": "giraffe.png", "syllables": ["زُ", "را", "فُ", "ة"], "audio": "zarafa" }]
+        }
+      ]
+    },
+    {
+      "id": "writing-expression",
+      "title": "إِنْتَاجٌ كِتَابِيٌّ",
+      "screens": [
+        {
+          "id": "sentence-building",
+          "type": "sentence-reordering",
+          "title": "أُرَتِّبُ الكَلِمَاتِ",
+          "instruction": "أُرَتِّبُ الكَلِمَاتِ لِلْحُصُولِ عَلَى جُمْلَةٍ مُفِيدَةٍ",
+          "sentences": [
+            { "id": "s1", "words": ["زينب", "زرعت", "زهرةً"], "wordsVocalized": ["زَيْنَبُ", "زَرَعَتْ", "زَهْرَةً"], "correct": ["زينب", "زرعت", "زهرةً"], "audio": "zaynab-zaraat-zahratan" },
+            { "id": "s2", "words": ["رمزي", "زار", "صديقه", "زيدٍ"], "wordsVocalized": ["رَمْزِيُ", "زَارَ", "صَدِيقَهُ", "زَيْدٍ"], "correct": ["رمزي", "زار", "صديقه", "زيدٍ"], "audio": "ramzi-zar-sadeeqahu-zaid" },
+            { "id": "s3", "words": ["زيتًا", "خبزًا", "و", "أكلت"], "wordsVocalized": ["زَيْتًا", "خُبْزًا", "وَ", "أَكَلَتْ"], "correct": ["أكلت", "خبزًا", "و", "زيتًا"], "audio": "akalt-khubzan-wa-zaytan" }
+          ]
+        },
+        {
+          "id": "listening-matching",
+          "type": "listening-matching",
+          "title": "اسْتَمِعْ وَطَابِقْ",
+          "instruction": "اسْتَمِعْ إِلَى الجُمَلِ وَطَابِقْهَا مَعَ الصُّورِ المُنَاسِبَةِ",
+          "sentences": [
+            { "id": "l1", "text": "يَجْمَعُ رَمْزِي وَزَيْنَبُ حَبَّاتِ الزَّيْتُونِ.", "image": "collecting-olives.png", "audio": "yajma-ramzi-wa-zaynab" },
+            { "id": "l2", "text": "زَارَ رَمْزِي وَزَيْنَبُ ضَيْعَةَ العَمِّ حَمْزَةَ.", "image": "visiting-farm.png", "audio": "zar-ramzi-wa-zaynab" },
+            { "id": "l3", "text": "أَخْرَجَ العَمُّ حَمْزَةُ قَارُورَةَ زَيْتٍ وَخُبْزًا.", "image": "uncle-hamza-food.png", "audio": "akhraj-uncle-hamza" }
+          ]
+        }
+      ]
+    }
+  ]
+}

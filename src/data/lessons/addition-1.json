@@ -1,0 +1,39 @@
+{
+  "id": "addition-1",
+  "title": "الجمع 1",
+  "description": "تعلم أساسيات الجمع بطريقة ممتعة",
+  "stages": [
+    {
+      "id": "exercises",
+      "title": "تمارين الجمع",
+      "screens": [
+        {
+          "id": "add-5-2",
+          "type": "multiple-choice",
+          "title": "جمع التمر",
+          "instruction": "🫒🫒🫒🫒🫒 + 🫒🫒 ❓ 5 + 2 = ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "7", "correct": true },
+            { "id": "c2", "text": "8", "correct": false },
+            { "id": "c3", "text": "6", "correct": false }
+          ]
+        },
+        {
+          "id": "add-3-1",
+          "type": "multiple-choice",
+          "title": "جمع الموز",
+          "instruction": "🍌🍌🍌 + 🍌 ❓ 3 + 1 = ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "c1", "text": "4", "correct": true },
+            { "id": "c2", "text": "2", "correct": false },
+            { "id": "c3", "text": "5", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

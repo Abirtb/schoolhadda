@@ -1,0 +1,122 @@
+{
+  "id": "jam3",
+  "title": "جَمْع",
+  "description": "لعبة الجمع بالصور: السَّلَّتان والعدد الصحيح",
+  "stages": [
+    {
+      "id": "game",
+      "title": "لعبة الجمع",
+      "screens": [
+        {
+          "id": "addition-visual",
+          "type": "addition-exercise",
+          "title": "لعبة الجمع بالصور",
+          "instruction": "انظر إلى السَّلَّتَيْنِ واختر العدد الصحيح.",
+          "visualQuestionImage": "addition-question.png",
+          "visualEqualsImage": "addition-equals.png",
+          "visualPlusImage": "addition-plus.png",
+          "questions": [
+            {
+              "id": "q1",
+              "left": 5,
+              "right": 2,
+              "answer": 7,
+              "leftImage": "addition-basket-5.png",
+              "rightImage": "addition-basket-2.png",
+              "audio": "خَمْسَة وَاثْنَانْ يَسَاوِيَانِ سَبْعَة"
+            },
+            {
+              "id": "q2",
+              "left": 3,
+              "right": 1,
+              "answer": 4,
+              "leftImage": "addition-basket-3.png",
+              "rightImage": "addition-basket-1.png",
+              "audio": "ثَلَاثَة وَوَاحِد يَسَاوِيَانِ أَرْبَعَة"
+            }
+          ]
+        },
+        {
+          "id": "addition-equation-cars",
+          "type": "addition-equation-fill",
+          "title": "أَكْمِلِ العَدَدَ في المُعَادَلَة",
+          "instruction": "انْظُرْ إِلَى الصُورَةِ وَأَكْمِلِ المُعَادَلَةَ. عَدَّ السِّيَارَاتِ وَضَعِ العَدَدَ في المُرَبَّعَاتِ.",
+          "image": "addition-equation-cars-3-2.png",
+          "questions": [
+            {
+              "id": "eq1",
+              "left": 3,
+              "right": 2,
+              "answer": 5,
+              "audio": "ثَلَاثَة وَاثْنَانْ يَسَاوِيَانِ خَمْسَة"
+            }
+          ]
+        },
+        {
+          "id": "addition-equation-apples",
+          "type": "addition-equation-fill",
+          "title": "أَكْمِلِ العَدَدَ في المُعَادَلَة",
+          "instruction": "انْظُرْ إِلَى الصُورَةِ وَأَكْمِلِ المُعَادَلَةَ. عَدَّ التُفَّاحَاتِ وَضَعِ العَدَدَ في المُرَبَّعَاتِ.",
+          "image": "addition-equation-apples-4-3.png",
+          "questions": [
+            {
+              "id": "eq1",
+              "left": 4,
+              "right": 3,
+              "answer": 7,
+              "audio": "أَرْبَعَة وَثَلَاثَة يَسَاوِيَانِ سَبْعَة"
+            }
+          ]
+        },
+        {
+          "id": "addition-equation-stars",
+          "type": "addition-equation-fill",
+          "title": "أَكْمِلِ العَدَدَ في المُعَادَلَة",
+          "instruction": "انْظُرْ إِلَى الصُورَةِ وَأَكْمِلِ المُعَادَلَةَ. عَدَّ النُجُومَ وَضَعِ العَدَدَ في المُرَبَّعَاتِ.",
+          "image": "addition-equation-stars-2-4.png",
+          "questions": [
+            {
+              "id": "eq1",
+              "left": 2,
+              "right": 4,
+              "answer": 6,
+              "audio": "اثْنَان وَأَرْبَعَة يَسَاوِيَانِ سِتَّة"
+            }
+          ]
+        },
+        {
+          "id": "addition-equation-fish",
+          "type": "addition-equation-fill",
+          "title": "أَكْمِلِ العَدَدَ في المُعَادَلَة",
+          "instruction": "انْظُرْ إِلَى الصُورَةِ وَأَكْمِلِ المُعَادَلَةَ. عَدَّ الأَسْمَاكَ وَضَعِ العَدَدَ في المُرَبَّعَاتِ.",
+          "image": "addition-equation-fish-4-1.png",
+          "questions": [
+            {
+              "id": "eq1",
+              "left": 4,
+              "right": 1,
+              "answer": 5,
+              "audio": "أَرْبَعَة وَوَاحِد يَسَاوِيَانِ خَمْسَة"
+            }
+          ]
+        },
+        {
+          "id": "addition-equation-balls",
+          "type": "addition-equation-fill",
+          "title": "أَكْمِلِ العَدَدَ في المُعَادَلَة",
+          "instruction": "انْظُرْ إِلَى الصُورَةِ وَأَكْمِلِ المُعَادَلَةَ. عَدَّ الكُرَاتِ وَضَعِ العَدَدَ في المُرَبَّعَاتِ.",
+          "image": "addition-equation-balls-2-3.png",
+          "questions": [
+            {
+              "id": "eq1",
+              "left": 2,
+              "right": 3,
+              "answer": 5,
+              "audio": "اثْنَان وَثَلَاثَة يَسَاوِيَانِ خَمْسَة"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

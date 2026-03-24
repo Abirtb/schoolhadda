@@ -1,0 +1,154 @@
+{
+  "id": "numbers-11-19",
+  "title": "الأعداد من 11 إلى 19",
+  "description": "تعلم الأعداد من 11 إلى 19 بطريقة ممتعة",
+  "stages": [
+    {
+      "id": "introduction",
+      "title": "مقدمة",
+      "screens": [
+        {
+          "id": "numbers-intro",
+          "type": "number-exercise",
+          "title": "الأعداد من 11 إلى 19",
+          "instruction": "تعرف على الأعداد من 11 إلى 19",
+          "numbers": [
+            { "value": 11, "display": "أحد عشر", "audio": "eleven" },
+            { "value": 12, "display": "اثنا عشر", "audio": "twelve" },
+            { "value": 13, "display": "ثلاثة عشر", "audio": "thirteen" },
+            { "value": 14, "display": "أربعة عشر", "audio": "fourteen" },
+            { "value": 15, "display": "خمسة عشر", "audio": "fifteen" },
+            { "value": 16, "display": "ستة عشر", "audio": "sixteen" },
+            { "value": 17, "display": "سبعة عشر", "audio": "seventeen" },
+            { "value": 18, "display": "ثمانية عشر", "audio": "eighteen" },
+            { "value": 19, "display": "تسعة عشر", "audio": "nineteen" }
+          ],
+          "targetRange": { "min": 11, "max": 19 }
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "أنشطة تفاعلية",
+      "screens": [
+        {
+          "id": "discover-number",
+          "type": "multiple-choice",
+          "title": "النشاط 1: أكْتَشِفُ العدد",
+          "instruction": "لَدَيْك عِدَّة كُرَاتٍ في السَّلَّةِ. اِحْسِبْهَا وَاخْتَرْ العَدَدَ الصَّحِيحَ. ⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽ ❓ كَمْ هُوَ العَدَدُ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "a1", "text": "اِثْنَا عَشَرَ", "correct": true },
+            { "id": "a2", "text": "ثَلاثَةَ عَشَرَ", "correct": false },
+            { "id": "a3", "text": "أَرْبَعَةَ عَشَرَ", "correct": false }
+          ]
+        },
+        {
+          "id": "represent-number",
+          "type": "multiple-choice",
+          "title": "النشاط 2: أُمَثِّلُ العَدَد",
+          "instruction": "لَدَيْكَ 13 تفاحة 🍎. اضغط على الصورة التي تُظْهِرُ العَدَدَ الصَّحِيحَ.",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "b1", "text": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎", "correct": false },
+            { "id": "b2", "text": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎", "correct": true },
+            { "id": "b3", "text": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎", "correct": false }
+          ]
+        },
+        {
+          "id": "compare-numbers",
+          "type": "number-comparison",
+          "title": "النشاط 3: أُقَارِنُ الأعداد",
+          "instruction": "أيُّ العددين أَكْبَرُ؟",
+          "comparisons": [
+            {
+              "id": "comp1",
+              "left": { "value": 15 },
+              "right": { "value": 17 },
+              "correct": "right",
+              "audio": "خَمْسَةَ عَشَرَ أَو سَبْعَةَ عَشَرَ"
+            }
+          ]
+        },
+        {
+          "id": "true-false-4",
+          "type": "multiple-choice",
+          "title": "النشاط 4: صحيح أو خطأ",
+          "instruction": "❓ 16 > 14",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "tf1", "text": "✔ صحيح", "correct": true },
+            { "id": "tf2", "text": "✘ خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "order-numbers-5",
+          "type": "ordering",
+          "title": "النشاط 5: أَرَتِّبُ الأعداد",
+          "instruction": "لَدَيْكَ أَرْبَعَةُ أَعْدَادٍ: 11، 13، 12، 15. رَتِّبْهَا مِنَ الأَصْغَرِ إِلَى الأَكْبَرِ.",
+          "sentences": [
+            { "id": "n11", "text": "11", "order": 0 },
+            { "id": "n13", "text": "13", "order": 2 },
+            { "id": "n12", "text": "12", "order": 1 },
+            { "id": "n15", "text": "15", "order": 3 }
+          ]
+        },
+        {
+          "id": "missing-number-6",
+          "type": "multiple-choice",
+          "title": "النشاط 6: أكمل العدد المفقود",
+          "instruction": "❓ 11، ___، 13، 14",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "m1", "text": "12", "correct": true },
+            { "id": "m2", "text": "15", "correct": false },
+            { "id": "m3", "text": "16", "correct": false }
+          ]
+        },
+        {
+          "id": "sum-balls-7",
+          "type": "multiple-choice",
+          "title": "النشاط 7",
+          "instruction": "لَدَيْكَ 3 + 9 كرة ⚽. كَمْ هُوَ المجموع؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "s1", "text": "11", "correct": false },
+            { "id": "s2", "text": "12", "correct": true },
+            { "id": "s3", "text": "10", "correct": false }
+          ]
+        },
+        {
+          "id": "tap-19-balls-8",
+          "type": "multiple-choice",
+          "title": "النشاط 8",
+          "instruction": "اضغط على الصورة التي تُظْهِرُ 19 كرة",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "b18", "text": "⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽", "correct": false },
+            { "id": "b19", "text": "⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽", "correct": true },
+            { "id": "b17", "text": "⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽", "correct": false }
+          ]
+        },
+        {
+          "id": "sum-11-5-9",
+          "type": "multiple-choice",
+          "title": "النشاط 9: كم يساوي المجموع؟",
+          "instruction": "11+5=.... ؟",
+          "successMessage": "أحسنت! 🌟",
+          "errorMessage": "حاوِل مَرَّة أُخرى",
+          "choices": [
+            { "id": "sum1", "text": "15", "correct": false },
+            { "id": "sum2", "text": "16", "correct": true },
+            { "id": "sum3", "text": "17", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

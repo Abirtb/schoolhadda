@@ -1,0 +1,36 @@
+{
+  "id": "zay-khat",
+  "title": "خط",
+  "description": "مَرْحَلَةُ الخَطِّ: تَدْرِيبٌ عَلَى كِتَابَةِ حَرْفِ الزَّايِ",
+  "stages": [
+    {
+      "id": "khat",
+      "title": "أَقْيْسَةُ حَرْفُ آلزَّاي",
+      "screens": [
+        {
+          "id": "khat-videos",
+          "type": "youtube-videos",
+          "title": "أَقْيْسَةُ حَرْفُ آلزَّاي",
+          "instruction": "شَاهِدِ آلْفِيدْيُوهَاتِ وَتَدَرَّبْ عَلَى آلْخَطِّ.",
+          "videos": [
+            {
+              "id": "khat-vid-1",
+              "title": "أُشَاهِدُ هَذَا آلْفِيدْيُو:",
+              "url": "https://www.youtube.com/watch?v=oJe3e5BjYdM"
+            },
+            {
+              "id": "khat-vid-2",
+              "title": "أُشَاهِدُ هَذَا آلْفِيدْيُو وَأَتَّبِعُ عَلَـى لَوْحَتِـي:",
+              "url": "https://www.youtube.com/watch?v=Tm92800tZ0U"
+            },
+            {
+              "id": "khat-vid-3",
+              "title": "أُشَاهِدُ هَذَا آلْفِيدْيُو وَأَتَّبِعُ عَلَـى لَوْحَتِـي:",
+              "url": "https://www.youtube.com/watch?v=mI35qJFXGe0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

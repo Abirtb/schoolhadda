@@ -1,0 +1,133 @@
+{
+  "id": "human-growth",
+  "title": "النُّمُوُ عِنْدَ الإِنْسَانِ",
+  "description": "التَّغْيِيرَاتُ الَّتِي تَطْرَأُ عِنْدَ نُمُوِّ الإِنْسَانِ",
+  "stages": [
+    {
+      "id": "introduction",
+      "title": "مقدمة",
+      "screens": [
+        {
+          "id": "intro-reading",
+          "type": "reading",
+          "title": "مَرَاحِلُ النُّمُوِّ",
+          "instruction": "اسْتَمِعْ إِلَى النَّصِّ عَنْ مَرَاحِلِ نُمُوِّ الإِنْسَانِ",
+          "text": "الإِنْسَانُ يَنْمُو وَيَتَغَيَّرُ مَعَ الوَقْتِ.\nعِنْدَمَا نُولَدُ، نَكُونُ أَطْفَالاً صِغَاراً.\nثُمَّ نَكْبُرُ وَنَصْبِحُ أَطْفَالاً أَكْبَرَ.\nوَبَعْدَهَا نَصْبِحُ شُبَّاناً.\nوَفِي النِّهَايَةِ نَصْبِحُ كِبَاراً.",
+          "audio": "human-growth-intro"
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "أنشطة تفاعلية",
+      "screens": [
+        {
+          "id": "fill-in-choice-growth",
+          "type": "fill-in-choice",
+          "title": "1️⃣ أكْمِلْ بـ (اختيار من قائمة)",
+          "instruction": "الكلمات: رَضِيع – طِفْل – شاب – شَيْخ",
+          "choices": [
+            { "id": "radii", "text": "رَضِيعٌ" },
+            { "id": "tifl", "text": "طِفْلٌ" },
+            { "id": "shab", "text": "شابٌ" },
+            { "id": "shaykh", "text": "شَيْخٌ" }
+          ],
+          "questions": [
+            { "id": "a", "text": "أَنَا قَوِيٌّ وَنَشِيطٌ وَلَدَيَّ عَضَلَاتٌ قَوِيَّةٌ، فَأَنَا:", "correctChoiceId": "shab" },
+            { "id": "b", "text": "أَنَا أَلْعَبُ كَثِيرًا وَأُحِبُّ الجَرِيَ، فَأَنَا:", "correctChoiceId": "tifl" },
+            { "id": "c", "text": "أَنَا شَعْرِي أَبْيَضُ وَأَمْشِي بِبُطْءٍ، فَأَنَا:", "correctChoiceId": "shaykh" },
+            { "id": "d", "text": "أَنَا لا أَمْشِي وَلا أَتَكَلَّمُ، أُحِبُّ شُرْبَ الحَلِيبِ وَأَنَامُ كَثِيرًا، فَأَنَا:", "correctChoiceId": "radii" }
+          ]
+        },
+        {
+          "id": "order-stages",
+          "type": "ordering",
+          "title": "2️⃣ أَرْتِّبْ (ترتيب رقمي)",
+          "instruction": "رَتِّبْ مَرَاحِلَ النُّمُوِّ مِنَ الأَصْغَرِ إِلَى الأَكْبَرِ.",
+          "sentences": [
+            { "id": "s1", "text": "رَضِيعٌ", "order": 0, "image": "baby.png" },
+            { "id": "s2", "text": "طِفْلٌ", "order": 1, "image": "teen.png" },
+            { "id": "s3", "text": "شَابٌ", "order": 2, "image": "child.png" },
+            { "id": "s4", "text": "شَيْخٌ", "order": 3, "image": "adult.png" }
+          ]
+        },
+        {
+          "id": "stage-choice-child",
+          "type": "multiple-choice",
+          "title": "3️⃣ أَسْتَعْمِلْ (اختيار مرحلة صحيحة)",
+          "instruction": "طفل يلعب مع كرة. هذِهِ المَرْحَلَةُ:",
+          "image": "child-playing-ball.png",
+          "choices": [
+            { "id": "radii", "text": "رَضِيعٌ", "correct": false },
+            { "id": "tifl", "text": "طِفْلٌ", "correct": true },
+            { "id": "shab", "text": "شابٌ", "correct": false },
+            { "id": "shaykh", "text": "شَيْخٌ", "correct": false }
+          ]
+        },
+        {
+          "id": "stage-choice-shepherd",
+          "type": "multiple-choice",
+          "title": "4️⃣ أَرْبِطْ (اختيار رقمي)",
+          "instruction": "رَاعٍ كبير في السن. هذَا الرَّاعِي:",
+          "image": "shepherd-elder.png",
+          "choices": [
+            { "id": "tifl", "text": "طِفْلٌ", "correct": false },
+            { "id": "kahl", "text": "كَهْلٌ", "correct": true }
+          ]
+        },
+        {
+          "id": "tf-radii",
+          "type": "multiple-choice",
+          "title": "6️⃣ صحيح أَو خطأ",
+          "instruction": "الرَّضِيعُ يَمْشِي وَيَتَكَلَّمُ.",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": false },
+            { "id": "false", "text": "خطأ", "correct": true }
+          ]
+        },
+        {
+          "id": "tf-tifl",
+          "type": "multiple-choice",
+          "title": "6️⃣ صحيح أَو خطأ",
+          "instruction": "الطِّفْلُ يَلْعَبُ وَيَجْرِي.",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "tf-shab",
+          "type": "multiple-choice",
+          "title": "6️⃣ صحيح أَو خطأ",
+          "instruction": "الشَّابُّ قَوِيٌّ وَنَشِيطٌ.",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "tf-shaykh",
+          "type": "multiple-choice",
+          "title": "6️⃣ صحيح أَو خطأ",
+          "instruction": "الشَّيْخُ شَعْرُهُ أَبْيَضُ.",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        },
+        {
+          "id": "select-children",
+          "type": "multiple-select",
+          "title": "اضغط على كل صور الأطفال",
+          "instruction": "اضْغَطْ عَلَى كُلِّ مَرْحَلَةٍ مِنْ مَرَاحِلِ الطُّفُولَةِ (رَضِيع، طِفْل).",
+          "choices": [
+            { "id": "radii", "text": "رَضِيعٌ", "correct": true },
+            { "id": "tifl", "text": "طِفْلٌ", "correct": true },
+            { "id": "shab", "text": "شابٌ", "correct": false },
+            { "id": "shaykh", "text": "شَيْخٌ", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

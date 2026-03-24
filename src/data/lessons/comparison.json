@@ -1,0 +1,139 @@
+{
+  "id": "comparison",
+  "title": "المُقَارَنَةُ - أَخَفُّ وَأَثْقَلُ",
+  "description": "تَعَلَّمْ المُقَارَنَةَ بَيْنَ الأَشْيَاءِ - مَا هُوَ أَخَفُّ وَمَا هُوَ أَثْقَلُ",
+  "stages": [
+    {
+      "id": "introduction",
+      "title": "مقدمة",
+      "screens": [
+        {
+          "id": "comparison-intro",
+          "type": "reading",
+          "title": "المُقَارَنَةُ",
+          "instruction": "اسْتَمِعْ إِلَى النَّصِّ عَنْ المُقَارَنَةِ",
+          "text": "يُمْكِنُنَا مُقَارَنَةُ الأَشْيَاءِ.\nبَعْضُ الأَشْيَاءِ خَفِيفَةٌ.\nوَبَعْضُ الأَشْيَاءِ ثَقِيلَةٌ.\nالرِّيشَةُ أَخَفُّ مِنَ الحَجَرِ.\nالحَجَرُ أَثْقَلُ مِنَ الرِّيشَةِ.",
+          "audio": "comparison-intro"
+        }
+      ]
+    },
+    {
+      "id": "comparison-games",
+      "title": "أَلْعَابُ المُقَارَنَةِ",
+      "screens": [
+        {
+          "id": "light-body-question",
+          "type": "multiple-choice",
+          "title": "المُقَارَنَةُ",
+          "instruction": "الجِسْمُ الخَفِيفُ هُوَ الَّذِي:",
+          "choices": [
+            { "id": "easy", "text": "يسهل حمله", "correct": true },
+            { "id": "hard", "text": "يصعب حمله", "correct": false }
+          ]
+        },
+        {
+          "id": "tap-light-body",
+          "type": "multiple-choice",
+          "title": "المُقَارَنَةُ",
+          "instruction": "اضْغَطْ عَلَى الجِسْمِ الخَفِيفِ:",
+          "choices": [
+            { "id": "feather", "text": "رِيشَةٌ", "image": "feather-light.png", "correct": true },
+            { "id": "rock", "text": "حَجَرٌ", "image": "rock.png", "correct": false },
+            { "id": "bag", "text": "حَقِيبَةٌ", "image": "bag.png", "correct": false }
+          ]
+        },
+        {
+          "id": "comparison-questions",
+          "type": "multiple-choice",
+          "title": "أَسْئِلَةٌ عَنْ المُقَارَنَةِ",
+          "instruction": "اخْتَرِ الإجَابَةَ الصَّحِيحَةَ",
+          "choices": [
+            {
+              "id": "q1-a",
+              "text": "الرِّيشَةُ أَخَفُّ مِنَ الحَجَرِ 🪶",
+              "correct": true
+            },
+            {
+              "id": "q1-b",
+              "text": "الحَجَرُ أَخَفُّ مِنَ الرِّيشَةِ 🪨",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "sand-bag-question",
+          "type": "multiple-choice",
+          "title": "المُقَارَنَةُ",
+          "instruction": "طِفْلَةٌ تَحْمِلُ كِيسَ لَعِبٍ + كِيسَ رَمْلٍ. لِمَاذَا لَمْ تَسْتَطِعْ حَمْلَ كِيسِ الرَّمْلِ؟",
+          "image": "girl-sand-toys.png",
+          "choices": [
+            { "id": "light", "text": "لِأَنَّهُ خَفِيفٌ", "correct": false },
+            { "id": "heavy", "text": "لِأَنَّهُ ثَقِيلٌ", "correct": true }
+          ]
+        },
+        {
+          "id": "observe-compare-pen-ball",
+          "type": "multiple-choice",
+          "title": "أُلَاحِظُ وَأُقَارِنُ (صُورَتَانِ)",
+          "instruction": "كُرَةٌ — قَلَمٌ. أَيُّ وَصْفٍ يُنَاسِبُ القَلَمَ؟",
+          "image": "ball.png",
+          "image2": "pen.png",
+          "choices": [
+            { "id": "lighter", "text": "أَخَفُّ مِنَ الكُرَةِ", "correct": true },
+            { "id": "heavier", "text": "أَثْقَلُ مِنَ الكُرَةِ", "correct": false }
+          ]
+        },
+        {
+          "id": "match-description-feather-rock",
+          "type": "image-choice-list",
+          "title": "المُقَارَنَةُ",
+          "instruction": "اضْغَطْ عَلَى الوَصْفِ المُنَاسِبِ.",
+          "items": [
+            { "id": "feather", "image": "feather-light.png", "correctChoiceId": "light" },
+            { "id": "rock", "image": "rock.png", "correctChoiceId": "heavy" }
+          ],
+          "choices": [
+            { "id": "light", "text": "خفيف" },
+            { "id": "heavy", "text": "ثقيل" }
+          ]
+        },
+        {
+          "id": "two-apples-question",
+          "type": "multiple-choice",
+          "title": "المُقَارَنَةُ",
+          "instruction": "تفاحتان متشابهتان. التفاحتان:",
+          "image": "apple.png",
+          "image2": "apple.png",
+          "choices": [
+            { "id": "same", "text": "لهما نفس الثقل", "correct": true },
+            { "id": "different", "text": "مختلفتان في الثقل", "correct": false }
+          ]
+        },
+        {
+          "id": "select-heavy-objects",
+          "type": "multiple-select",
+          "title": "المُقَارَنَةُ",
+          "instruction": "اختر كل الأجسام الثقيلة: اضغط على كل جسم ثقيل ثم اضغط تحقق.",
+          "choices": [
+            { "id": "rock", "text": "حَجَرٌ", "correct": true },
+            { "id": "feather", "text": "رِيشَةٌ", "correct": false },
+            { "id": "bag", "text": "حَقِيبَةٌ", "correct": true },
+            { "id": "pen", "text": "قلم", "correct": false }
+          ]
+        },
+        {
+          "id": "true-false-book-paper",
+          "type": "multiple-choice",
+          "title": "أضع صحيح أو خطأ (زرّان)",
+          "instruction": "الكتاب أثقل من الورقة",
+          "image": "book.png",
+          "image2": "paper.png",
+          "choices": [
+            { "id": "true", "text": "صحيح", "correct": true },
+            { "id": "false", "text": "خطأ", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "zay-tarkeb",
+  "title": "حرف الزاي تركيب",
+  "description": "مَرْحَلَةُ التَّرْكِيبِ: تَرْكِيبُ المَقَاطِعِ وَبِنَاءُ الكَلِمَاتِ",
+  "stages": [
+    {
+      "id": "word-construction",
+      "title": "مَرْحَلَةُ التَّرْكِيبِ",
+      "screens": [
+        {
+          "id": "construction-1",
+          "type": "syllable-completion",
+          "title": "اللعبة (1): أَخْتَارُ الْمَقْطَعَ الصَّحِيحَ",
+          "instruction": "المَقَاطِعُ المُعْرَضَةُ: اخْتَرِ المَقْطَعَ الصَّحِيحَ لِتُكْمِلَ الكَلِمَةَ.",
+          "questions": [
+            { "id": "q1", "partial": "........ـتُونٌ", "target": "زَيْتُونٌ", "image": "zaytoun-combine.png", "choices": [{ "text": "زَيْـ", "correct": true }, { "text": "سَيْـ", "correct": false }, { "text": "رَيْـ", "correct": false }] },
+            { "id": "q2", "partial": "......هْرَةٌ", "target": "زَهْرَةٌ", "image": "flower.png", "choices": [{ "text": "زَ", "correct": true }, { "text": "بَـ", "correct": false }, { "text": "كَـ", "correct": false }] },
+            { "id": "q3", "partial": "مَوْ....", "target": "مَوْزٌ", "image": "banana.png", "choices": [{ "text": "زٌ", "correct": true }, { "text": "نٌ", "correct": false }, { "text": "فٌ", "correct": false }] },
+            { "id": "q4", "partial": "خُبْــ.....", "target": "خُبْزٌ", "image": "khubz-combine.png", "choices": [{ "text": "ــزٌ", "correct": true }, { "text": "سٌ", "correct": false }, { "text": "لٌ", "correct": false }] },
+            { "id": "q5", "partial": "مَنْــ....لٌ", "target": "مَنْزِلٌ", "image": "manzil-combine.png", "choices": [{ "text": "ـــمَـ", "correct": false }, { "text": "ـــزِ", "correct": true }, { "text": "بٌ", "correct": false }] },
+            { "id": "q6", "partial": "جَــ....رٌ", "target": "جَزَرٌ", "image": "jazar-combine.png", "choices": [{ "text": "ـــسِـ", "correct": false }, { "text": "ـــفِـ", "correct": false }, { "text": "ــــزَ", "correct": true }] }
+          ]
+        },
+        {
+          "id": "construction-2-khubz",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "khubz", "target": "خُبْزٌ", "image": "khubz-combine.png", "syllables": ["خُبْـ", "ــزٌ"], "audio": "khubz" }]
+        },
+        {
+          "id": "construction-2-zaytoun",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "zaytoun", "target": "زَيْتُونٌ", "image": "zaytoun-combine.png", "syllables": ["زَيْـ", "ــتُونٌ"], "audio": "zaytoun" }]
+        },
+        {
+          "id": "construction-2-zarafa",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "zarafa", "target": "زَرَافَةٌ", "image": "zarafa-combine.png", "syllables": ["زَ", "رَا", "فَ", "ةٌ"], "audio": "zarafa" }]
+        },
+        {
+          "id": "construction-2-zaqzaqa",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "zaqzaqa", "target": "زَقْزَقَةٌ", "image": "zaqzaqa-combine.png", "syllables": ["زَقْـ", "ــزَقْـ", "ـَةٌ"], "audio": "zaqzaqa" }]
+        },
+        {
+          "id": "construction-2-manzil",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "manzil", "target": "مَنْزِلٌ", "image": "manzil-combine.png", "syllables": ["مَنْـ", "ــزِ", "لٌ"], "audio": "manzil" }]
+        },
+        {
+          "id": "construction-2-jazar",
+          "type": "syllable-building",
+          "title": "اللعبة (2) أركّب المقاطع",
+          "instruction": "أرَكَبُ الْمَقَاطِعَ لِأَتَحَصَلَ عَلَى كَلِمَاتٍ حَسَبَ الصُّورِ.",
+          "words": [{ "id": "jazar", "target": "جَزَرٌ", "image": "jazar-combine.png", "syllables": ["جَـ", "ــزَرٌ"], "audio": "jazar" }]
+        }
+      ]
+    }
+  ]
+}
